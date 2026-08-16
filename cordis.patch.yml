@@ -1,0 +1,5 @@
+# DSH bundle layer: add a detachable persistence guard after the official
+# session-persistence-jsonl provider has been mounted.
+- insert:
+    - id: dsh-provenance-guard
+      name: 'dsh-provenance-guard'

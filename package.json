@@ -1,0 +1,27 @@
+{
+  "name": "dsh-provenance-guard",
+  "version": "0.1.0",
+  "description": "Detachable DSH plugin that bounds oversized assistant provenance before session persistence.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0x677a/dsh-provenance-guard.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
