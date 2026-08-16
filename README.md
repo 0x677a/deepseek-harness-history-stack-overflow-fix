@@ -1,4 +1,7 @@
-# dsh-provenance-guard
+# DeepSeek Harness history stack-overflow fix
+
+`dsh-provenance-guard` — detachable plugin for the DeepSeek Harness history
+failure: `history unavailable` / `RangeError: Maximum call stack size exceeded`.
 
 Detachable DeepSeek Harness plugin for the `Maximum call stack size exceeded`
 history failure caused by an oversized `assistant/message.sourceEventSeqs` list.

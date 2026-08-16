@@ -1,7 +1,17 @@
 {
   "name": "dsh-provenance-guard",
   "version": "0.1.0",
-  "description": "Detachable DSH plugin that bounds oversized assistant provenance before session persistence.",
+  "description": "Detachable DeepSeek Harness fix for history unavailable and Maximum call stack size exceeded caused by oversized assistant provenance.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "session-history",
+    "maximum-call-stack-size-exceeded",
+    "history-unavailable",
+    "sourceeventseqs",
+    "provenance",
+    "cordis-plugin"
+  ],
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
@@ -17,7 +27,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/0x677a/dsh-provenance-guard.git"
+    "url": "git+https://github.com/0x677a/deepseek-harness-history-stack-overflow-fix.git"
   },
   "peerDependencies": {
     "@deepseek-ai/dsh": ">=0.1.0-rc.6 <0.2.0"
