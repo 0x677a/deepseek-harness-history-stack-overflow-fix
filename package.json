@@ -19,6 +19,9 @@
     "type": "git",
     "url": "git+https://github.com/0x677a/dsh-provenance-guard.git"
   },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.1.0-rc.6 <0.2.0"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
