@@ -1,6 +1,6 @@
 {
   "name": "dsh-provenance-guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Detachable DeepSeek Harness fix for history unavailable and Maximum call stack size exceeded caused by oversized assistant provenance.",
   "keywords": [
     "deepseek-harness",

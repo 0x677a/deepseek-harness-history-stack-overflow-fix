@@ -34,6 +34,6 @@ guard without changing the official DSH installation.
 
 ## Version and compatibility
 
-- Plugin version: `0.1.0`
+- Plugin version: `0.1.1`
 - DSH compatibility: `@deepseek-ai/dsh >=0.1.0-rc.6 <0.2.0`
 - Tested with: `@deepseek-ai/dsh 0.1.0-rc.6`
