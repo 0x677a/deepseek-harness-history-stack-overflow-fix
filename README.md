@@ -29,9 +29,7 @@ dsh plugin --profile web add /path/to/dsh-provenance-guard
 Then restart `dsh web`. Removing the dependency and restarting disables the
 guard without changing the official DSH installation.
 
-## Version
-
-## Compatibility
+## Version and compatibility
 
 - Plugin version: `0.1.0`
 - DSH compatibility: `@deepseek-ai/dsh >=0.1.0-rc.6 <0.2.0`
